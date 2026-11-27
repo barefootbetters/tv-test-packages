@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "id": "bass-cd",
+      "title": "Beneath a Steel Sky (CD, freeware)",
+      "version": "1.2",
+      "size": 69377781,
+      "sha256": "53209b9400eab6fd7fa71518b2f357c8de75cfeaa5ba57024575ab79cc974593",
+      "url": "https://github.com/barefootbetters/tv-test-packages/releases/download/packages-2026-11-26/bass-cd-1.2.zip"
+    },
+    {
+      "id": "neg-wrong-hash",
+      "title": "Negative test: wrong SHA-256",
+      "version": "1",
+      "size": 199,
+      "sha256": "0d1c9c751d3000488ed1c09f5c02b0c3fe2b093346b8bdbee7dab732b7c1d221",
+      "url": "https://github.com/barefootbetters/tv-test-packages/releases/download/packages-2026-11-26/neg-wrong-hash.zip"
+    },
+    {
+      "id": "neg-zip-slip",
+      "title": "Negative test: entry escapes the folder",
+      "version": "1",
+      "size": 361,
+      "sha256": "d18c2717e8ef0ca05c8b271f5d34239e794d0aedb735c9094b213d1babf8f545",
+      "url": "https://github.com/barefootbetters/tv-test-packages/releases/download/packages-2026-11-26/neg-zip-slip.zip"
+    },
+    {
+      "id": "neg-elf",
+      "title": "Negative test: ELF executable inside",
+      "version": "1",
+      "size": 186,
+      "sha256": "105ad767608ba83ed0728770cb3ce2bf4b2aadbe419b7481fc8898aa5f9aa080",
+      "url": "https://github.com/barefootbetters/tv-test-packages/releases/download/packages-2026-11-26/neg-elf.zip"
+    },
+    {
+      "id": "neg-so",
+      "title": "Negative test: .so file inside",
+      "version": "1",
+      "size": 144,
+      "sha256": "d49bb19ff6f053bee94e3d1798e5944f0108df8ff3eff619604ca56c2053fbda",
+      "url": "https://github.com/barefootbetters/tv-test-packages/releases/download/packages-2026-11-26/neg-so.zip"
+    }
+  ]
+}

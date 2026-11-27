@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "id": "bass-cd",
+      "title": "Beneath a Steel Sky (CD, freeware, repackaged)",
+      "version": "1.2.1",
+      "size": 69391078,
+      "sha256": "1576aae92766f5f07c860c199597db9d6badee7117e21ddd79374ba074c23197",
+      "url": "https://github.com/barefootbetters/tv-test-packages/releases/download/packages-2026-11-26/bass-cd-1.2.1.zip"
+    }
+  ]
+}

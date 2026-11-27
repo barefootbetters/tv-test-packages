@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "id": "bass-cd",
+      "title": "Beneath a Steel Sky (CD, freeware)",
+      "version": "1.2",
+      "size": 69377781,
+      "sha256": "53209b9400eab6fd7fa71518b2f357c8de75cfeaa5ba57024575ab79cc974593",
+      "url": "https://downloads.scummvm.org/frs/extras/Beneath%20a%20Steel%20Sky/bass-cd-1.2.zip"
+    }
+  ]
+}
